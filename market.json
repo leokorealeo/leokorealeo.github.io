@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-11-30T22:44:49Z",
+  "updatedAt": "2026-12-01T11:17:40Z",
   "indices": [
     {
       "name": "코스피",
       "category": "한국",
-      "value": "5,221.17",
-      "change": "+305.49",
-      "changePercent": "6.21"
+      "value": "5,284.58",
+      "change": "+63.41",
+      "changePercent": "1.21"
     },
     {
       "name": "코스닥",
       "category": "한국",
-      "value": "736.55",
-      "change": "+27.56",
-      "changePercent": "3.89"
+      "value": "731.72",
+      "change": "-4.83",
+      "changePercent": "-0.66"
     },
     {
       "name": "S&P 500",
@@ -32,32 +32,32 @@
     {
       "name": "닛케이225",
       "category": "일본",
-      "value": "60,070.75",
-      "change": "+1,359.64",
-      "changePercent": "2.32"
+      "value": "60,355.85",
+      "change": "+285.10",
+      "changePercent": "0.47"
     },
     {
       "name": "USD/KRW",
       "category": "환율",
-      "value": "1,325.16",
-      "change": "-7.84",
-      "changePercent": "-0.59"
+      "value": "1,326.43",
+      "change": "+1.02",
+      "changePercent": "0.08"
     }
   ],
   "stocks": [
     {
       "name": "삼성전자",
       "category": "반도체",
-      "value": "191,700",
-      "change": "+12,600",
-      "changePercent": "7.04"
+      "value": "193,200",
+      "change": "+1,500",
+      "changePercent": "0.78"
     },
     {
       "name": "SK하이닉스",
       "category": "반도체",
-      "value": "1,237,000",
-      "change": "+127,000",
-      "changePercent": "11.44"
+      "value": "1,260,000",
+      "change": "+23,000",
+      "changePercent": "1.86"
     },
     {
       "name": "NVIDIA",
@@ -69,9 +69,9 @@
     {
       "name": "비트코인",
       "category": "코인",
-      "value": "58,903",
-      "change": "-1,051",
-      "changePercent": "-1.75"
+      "value": "61,275",
+      "change": "+1,733",
+      "changePercent": "2.91"
     }
   ]
 }
