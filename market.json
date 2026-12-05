@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:22:23Z",
+  "updatedAt": "2026-12-05T04:32:27Z",
   "indices": [
     {
       "name": "코스피",
@@ -12,8 +12,8 @@
       "name": "코스닥",
       "category": "한국",
       "value": "711.39",
-      "change": "-20.81",
-      "changePercent": "-2.84"
+      "change": "-44.74",
+      "changePercent": "-5.92"
     },
     {
       "name": "S&P 500",
@@ -26,7 +26,7 @@
       "name": "나스닥",
       "category": "미국",
       "value": "24,186.78",
-      "change": "-586.24",
+      "change": "-586.22",
       "changePercent": "-2.37"
     },
     {
@@ -39,9 +39,9 @@
     {
       "name": "USD/KRW",
       "category": "환율",
-      "value": "1,318.08",
-      "change": "+0.56",
-      "changePercent": "0.04"
+      "value": "1,322.70",
+      "change": "+5.18",
+      "changePercent": "0.39"
     }
   ],
   "stocks": [
@@ -69,9 +69,9 @@
     {
       "name": "비트코인",
       "category": "코인",
-      "value": "44,723",
-      "change": "-8,038",
-      "changePercent": "-15.23"
+      "value": "44,570",
+      "change": "-849",
+      "changePercent": "-1.87"
     }
   ]
 }
