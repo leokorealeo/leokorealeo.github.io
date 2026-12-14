@@ -1,77 +1,77 @@
 {
-  "updatedAt": "2026-12-14T04:45:40Z",
+  "updatedAt": "2026-12-14T21:46:42Z",
   "indices": [
     {
       "name": "코스피",
       "category": "한국",
-      "value": "5,146.41",
-      "change": "+82.09",
-      "changePercent": "1.62"
+      "value": "5,131.24",
+      "change": "+66.92",
+      "changePercent": "1.32"
     },
     {
       "name": "코스닥",
       "category": "한국",
-      "value": "733.91",
-      "change": "+26.03",
-      "changePercent": "3.68"
+      "value": "734.17",
+      "change": "+26.29",
+      "changePercent": "3.71"
     },
     {
       "name": "S&P 500",
       "category": "미국",
-      "value": "7,066.17",
-      "change": "+19.60",
-      "changePercent": "0.28"
+      "value": "6,984.58",
+      "change": "-81.59",
+      "changePercent": "-1.15"
     },
     {
       "name": "나스닥",
       "category": "미국",
-      "value": "23,587.96",
-      "change": "+253.66",
-      "changePercent": "1.09"
+      "value": "23,308.75",
+      "change": "-279.21",
+      "changePercent": "-1.18"
     },
     {
       "name": "닛케이225",
       "category": "일본",
-      "value": "58,664.41",
-      "change": "+1,099.80",
-      "changePercent": "1.91"
+      "value": "58,683.56",
+      "change": "+1,118.95",
+      "changePercent": "1.94"
     },
     {
       "name": "USD/KRW",
       "category": "환율",
-      "value": "1,322.95",
-      "change": "-2.02",
-      "changePercent": "-0.15"
+      "value": "1,324.66",
+      "change": "-0.31",
+      "changePercent": "-0.02"
     }
   ],
   "stocks": [
     {
       "name": "삼성전자",
       "category": "반도체",
-      "value": "176,800",
-      "change": "+900",
-      "changePercent": "0.51"
+      "value": "175,500",
+      "change": "-400",
+      "changePercent": "-0.23"
     },
     {
       "name": "SK하이닉스",
       "category": "반도체",
-      "value": "1,205,000",
-      "change": "+40,000",
-      "changePercent": "3.43"
+      "value": "1,191,000",
+      "change": "+26,000",
+      "changePercent": "2.23"
     },
     {
       "name": "NVIDIA",
       "category": "AI",
-      "value": "127.53",
-      "change": "+1.96",
-      "changePercent": "1.56"
+      "value": "123.62",
+      "change": "-3.91",
+      "changePercent": "-3.07"
     },
     {
       "name": "비트코인",
       "category": "코인",
-      "value": "47,180",
-      "change": "-402",
-      "changePercent": "-0.84"
+      "value": "46,419",
+      "change": "-1,163",
+      "changePercent": "-2.44"
     }
   ]
 }
