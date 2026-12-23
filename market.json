@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-22T23:54:53Z",
+  "updatedAt": "2026-12-23T03:50:01Z",
   "indices": [
     {
       "name": "코스피",
       "category": "한국",
-      "value": "5,173.41",
-      "change": "-116.93",
-      "changePercent": "-2.21"
+      "value": "5,179.75",
+      "change": "+6.34",
+      "changePercent": "0.12"
     },
     {
       "name": "코스닥",
       "category": "한국",
-      "value": "744.27",
-      "change": "-2.65",
-      "changePercent": "-0.35"
+      "value": "733.69",
+      "change": "-10.58",
+      "changePercent": "-1.42"
     },
     {
       "name": "S&P 500",
       "category": "미국",
       "value": "7,318.07",
-      "change": "-31.09",
-      "changePercent": "-0.42"
+      "change": "+16.74",
+      "changePercent": "0.23"
     },
     {
       "name": "나스닥",
@@ -32,32 +32,32 @@
     {
       "name": "닛케이225",
       "category": "일본",
-      "value": "61,013.60",
-      "change": "-425.16",
-      "changePercent": "-0.69"
+      "value": "60,307.67",
+      "change": "-705.93",
+      "changePercent": "-1.16"
     },
     {
       "name": "USD/KRW",
       "category": "환율",
-      "value": "1,337.02",
-      "change": "+4.73",
-      "changePercent": "0.36"
+      "value": "1,337.15",
+      "change": "+0.55",
+      "changePercent": "0.04"
     }
   ],
   "stocks": [
     {
       "name": "삼성전자",
       "category": "반도체",
-      "value": "178,900",
-      "change": "-6,700",
-      "changePercent": "-3.61"
+      "value": "179,200",
+      "change": "+300",
+      "changePercent": "0.17"
     },
     {
       "name": "SK하이닉스",
       "category": "반도체",
-      "value": "1,182,000",
-      "change": "-65,000",
-      "changePercent": "-5.21"
+      "value": "1,173,000",
+      "change": "-9,000",
+      "changePercent": "-0.76"
     },
     {
       "name": "NVIDIA",
@@ -69,9 +69,9 @@
     {
       "name": "비트코인",
       "category": "코인",
-      "value": "48,025",
-      "change": "+3,042",
-      "changePercent": "6.76"
+      "value": "47,029",
+      "change": "-944",
+      "changePercent": "-1.97"
     }
   ]
 }
