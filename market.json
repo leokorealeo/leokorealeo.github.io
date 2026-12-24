@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:54:11Z",
+  "updatedAt": "2026-12-24T21:42:54Z",
   "indices": [
     {
       "name": "코스피",
@@ -18,16 +18,16 @@
     {
       "name": "S&P 500",
       "category": "미국",
-      "value": "7,427.53",
-      "change": "+49.09",
-      "changePercent": "0.67"
+      "value": "7,430.93",
+      "change": "+52.49",
+      "changePercent": "0.71"
     },
     {
       "name": "나스닥",
       "category": "미국",
-      "value": "25,220.77",
-      "change": "+191.81",
-      "changePercent": "0.77"
+      "value": "25,187.15",
+      "change": "+158.19",
+      "changePercent": "0.63"
     },
     {
       "name": "닛케이225",
@@ -39,9 +39,9 @@
     {
       "name": "USD/KRW",
       "category": "환율",
-      "value": "1,333.28",
-      "change": "-3.61",
-      "changePercent": "-0.27"
+      "value": "1,333.05",
+      "change": "-3.84",
+      "changePercent": "-0.29"
     }
   ],
   "stocks": [
@@ -62,16 +62,16 @@
     {
       "name": "NVIDIA",
       "category": "AI",
-      "value": "142.46",
-      "change": "+1.65",
-      "changePercent": "1.17"
+      "value": "141.83",
+      "change": "+1.02",
+      "changePercent": "0.72"
     },
     {
       "name": "비트코인",
       "category": "코인",
-      "value": "49,794",
-      "change": "+2,794",
-      "changePercent": "5.94"
+      "value": "48,407",
+      "change": "+1,406",
+      "changePercent": "2.99"
     }
   ]
 }
