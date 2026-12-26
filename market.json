@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T18:30:28Z",
+  "updatedAt": "2026-12-26T22:30:57Z",
   "indices": [
     {
       "name": "코스피",
@@ -33,7 +33,7 @@
       "name": "닛케이225",
       "category": "일본",
       "value": "60,245.04",
-      "change": "-370.35",
+      "change": "-370.36",
       "changePercent": "-0.61"
     },
     {
@@ -69,9 +69,9 @@
     {
       "name": "비트코인",
       "category": "코인",
-      "value": "49,578",
-      "change": "-280",
-      "changePercent": "-0.56"
+      "value": "49,053",
+      "change": "-805",
+      "changePercent": "-1.61"
     }
   ]
 }
