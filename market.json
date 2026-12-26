@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:50:05Z",
+  "updatedAt": "2026-12-26T13:51:01Z",
   "indices": [
     {
       "name": "코스피",
@@ -69,9 +69,9 @@
     {
       "name": "비트코인",
       "category": "코인",
-      "value": "48,917",
-      "change": "-941",
-      "changePercent": "-1.89"
+      "value": "49,334",
+      "change": "-524",
+      "changePercent": "-1.05"
     }
   ]
 }
